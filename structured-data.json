@@ -1,0 +1,157 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "Currency Exchange Portal",
+      "description": "Get real-time currency exchange rates and convert between 190+ world currencies. Trusted by businesses and individuals worldwide for accurate and up-to-date currency data.",
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://example.com/#organization",
+        "name": "Currency Exchange Portal",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://example.com/images/logo.png",
+          "width": 60,
+          "height": 60
+        }
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://example.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://example.com/currency_exchange.html#webpage",
+      "url": "https://example.com/currency_exchange.html",
+      "name": "Currency Exchange | Real-Time Rates & Converter",
+      "isPartOf": {
+        "@id": "https://example.com/#website"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Currency Exchange",
+        "description": "Financial service for converting one currency into another"
+      },
+      "description": "Get real-time currency exchange rates and convert between 190+ world currencies. Trusted by businesses and individuals worldwide for accurate and up-to-date currency data.",
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://example.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Currency Exchange",
+            "item": "https://example.com/currency_exchange.html"
+          }
+        ]
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://example.com/images/currency-exchange-hero.jpg",
+        "width": 1200,
+        "height": 630,
+        "caption": "Currency exchange converter interface"
+      },
+      "datePublished": "2023-11-07T00:00:00+00:00",
+      "dateModified": "2023-11-07T00:00:00+00:00",
+      "inLanguage": "en",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "xpath": [
+          "/html/head/title",
+          "/html/head/meta[@name='description']/@content"
+        ]
+      }
+    },
+    {
+      "@type": "FinancialService",
+      "@id": "https://example.com/#service",
+      "name": "Currency Exchange Service",
+      "description": "Provides real-time currency exchange rates and conversion services for 190+ world currencies.",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://example.com/#organization"
+      },
+      "serviceType": "Currency Exchange",
+      "areaServed": {
+        "@type": "Place",
+        "name": "Worldwide"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Individuals, Businesses, Travelers"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Currency Exchange Rates",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "USD to EUR Conversion"
+            },
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "priceType": "exchangeRate",
+              "price": 0.92,
+              "priceCurrency": "USD",
+              "referenceQuantity": 1
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "EUR to USD Conversion"
+            },
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "priceType": "exchangeRate",
+              "price": 1.09,
+              "priceCurrency": "EUR",
+              "referenceQuantity": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "Currency Exchange Portal",
+      "url": "https://example.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://example.com/images/logo.png",
+        "width": 300,
+        "height": 300,
+        "caption": "Currency Exchange Portal Logo"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+1-123-456-7890",
+        "contactType": "customer service",
+        "areaServed": "Worldwide",
+        "availableLanguage": ["en", "es", "fr", "de", "zh"]
+      },
+      "sameAs": [
+        "https://www.facebook.com/currencyexchange",
+        "https://twitter.com/currency_ex",
+        "https://www.linkedin.com/company/currencyexchange",
+        "https://www.instagram.com/currency_exchange"
+      ]
+    }
+  ]
+}

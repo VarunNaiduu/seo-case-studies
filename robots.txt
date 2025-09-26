@@ -1,0 +1,28 @@
+User-agent: *
+Disallow: 
+
+# Allow all crawlers to access all parts of the site
+
+# Sitemap location
+Sitemap: https://example.com/sitemap.xml
+
+# Crawl-delay directive for polite crawling
+Crawl-delay: 10
+
+# Block specific file types if needed
+# Disallow: /*.pdf$
+# Disallow: /*.doc$
+
+# Block bots that may cause issues
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: AhrefsBot
+Crawl-delay: 30
+
+User-agent: SemrushBot
+Crawl-delay: 30
+
+# Contact information
+# Host: example.com
+# Contact: webmaster@example.com
